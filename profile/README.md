@@ -28,7 +28,7 @@ Access is controlled by a holder gate, not by accounts.
 
 The balance is re-checked on a schedule during an open session. If the balance falls below 1 $DOTs, the session closes at the next check. The site never asks for a seed phrase or a private key, and DOTs does not take custody of holder funds.
 
-Full detail: [Access and limits](https://github.com/dots-ai-labs/dots-app/blob/main/docs/access.md).
+Full detail: [Access](https://github.com/dots-ai-labs/dots-app/blob/main/docs/access.md).
 
 ## The fee loop
 
@@ -53,33 +53,33 @@ flowchart LR
     G --> A
 ```
 
-Free does not mean unlimited. Per-wallet rate limits run server-side so one heavy user cannot drain capacity that belongs to every holder. Limits are equal for every holder and are tuned to the capacity of the inference fund. The full policy is in [Fees](https://github.com/dots-ai-labs/dots-app/blob/main/docs/fees.md).
+Free means free: no per-wallet usage caps. Every holder gets the same catalog and the same terms. The full policy is in [Fees](https://github.com/dots-ai-labs/dots-app/blob/main/docs/fees.md).
 
 ## Repositories
 
 | Repository | Contents |
 | --- | --- |
-| [dots-app](https://github.com/dots-ai-labs/dots-app) | The chat application: interface, holder gate, API, rate limits, and product documentation. |
+| [dots-app](https://github.com/dots-ai-labs/dots-app) | The chat application: interface, holder gate, API, and product documentation. |
 | [dots-models](https://github.com/dots-ai-labs/dots-models) | The model catalog as a public record: provider groups, the full model list, and the rules for adding models. |
 | [dots-ai-labs](https://github.com/dots-ai-labs/dots-ai-labs) | Project hub: what DOTs is, the documentation map, and the launch record. |
 | dots-app/docs | The operating documents: [access](https://github.com/dots-ai-labs/dots-app/blob/main/docs/access.md), [fees](https://github.com/dots-ai-labs/dots-app/blob/main/docs/fees.md), [models](https://github.com/dots-ai-labs/dots-app/blob/main/docs/models.md), and [security](https://github.com/dots-ai-labs/dots-app/blob/main/docs/security.md). |
 
 ## Status
 
-Pre-launch. The chat, the catalog and the holder gate are built and public at dots.pm. The chat opens at token launch: Monday, December 21, 2026, 12:00 PM (America/Caracas).
+Live. DOTs launched on Monday, December 21, 2026, 12:00 PM (America/Caracas). The chat and the API are open to wallets holding at least 1 $DOTs.
 
 - Chat application at dots.pm: a single screen, no landing page.
 - 448 models from 57 providers in one picker, grouped by provider.
 - Holder gate: hold at least 1 $DOTs.
-- Server-side per-wallet rate limits, equal for every holder.
-- Fee loop from launch: 3% to the inference fund, 1% to Pons.
+- Free means free: no per-wallet usage caps.
+- Fee loop live: 3% to the inference fund, 1% to Pons.
 
 ## Principles
 
 - **The chat is the product.** The chat is the first screen. There is no landing page in front of it.
 - **One offer.** Free inference for holders. No subscriptions, no credits, no pay-per-use.
-- **Equal access.** Every holder gets the same catalog and the same limits.
-- **Plain documents.** Fees, limits, and the gate are documented publicly, in this organization, before anyone has to ask.
+- **Equal access.** Every holder gets the same catalog and the same terms.
+- **Plain documents.** Fees, access, and the gate are documented publicly, in this organization, before anyone has to ask.
 
 ## Links
 
@@ -87,4 +87,4 @@ Pre-launch. The chat, the catalog and the holder gate are built and public at do
 - X: [@dots_labs](https://x.com/dots_labs)
 - Application: [github.com/dots-ai-labs/dots-app](https://github.com/dots-ai-labs/dots-app)
 - Catalog: [github.com/dots-ai-labs/dots-models](https://github.com/dots-ai-labs/dots-models)
-- Token: $DOTs on Robinhood Chain. The contract address is published at token launch on the site and on X.
+- Token: $DOTs on Robinhood Chain. Contract address: 0xb111fbee2ffd9b7f7641e10ca9b16c7d089166ca, published on the site protocol page and on X.
