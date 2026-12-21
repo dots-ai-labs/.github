@@ -1,6 +1,5 @@
 ![DOTs: the mercury drop over the chat](../assets/hero-banner.png)
 
-<p align="center"><img src="../assets/drop-mark.png" width="72" alt="The DOTs mercury drop mark"></p>
 
 # DOTs
 
